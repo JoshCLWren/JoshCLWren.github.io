@@ -11,29 +11,29 @@
       "alias": "factory-actions",
       "core": {
         "limit": 5000,
-        "low_water_24h": 2742,
-        "remaining": 2742,
-        "reset_at": "2026-11-29T01:29:22Z",
-        "used": 2258
+        "low_water_24h": 2362,
+        "remaining": 2362,
+        "reset_at": "2026-11-29T10:30:10Z",
+        "used": 2638
       },
       "graphql": {
         "limit": 5000,
         "low_water_24h": 4837,
-        "remaining": 4979,
-        "reset_at": "2026-11-29T02:17:32Z",
-        "used": 21
+        "remaining": 4975,
+        "reset_at": "2026-11-29T11:25:17Z",
+        "used": 25
       },
-      "observed_at": "2026-11-29T01:20:51.052610+00:00",
+      "observed_at": "2026-11-29T10:29:20.249270+00:00",
       "search": {
         "limit": 30,
         "low_water_24h": 24,
-        "remaining": 24,
-        "reset_at": "2026-11-29T01:21:13Z",
-        "used": 6
+        "remaining": 30,
+        "reset_at": "2026-11-29T10:30:20Z",
+        "used": 0
       }
     }
   ],
-  "published_at": "2026-11-29T01:21:40.821861Z",
+  "published_at": "2026-11-29T10:30:26.516672Z",
   "schema_version": 1,
   "top_consumers": null
 }
