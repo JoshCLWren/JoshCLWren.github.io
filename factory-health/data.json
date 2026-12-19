@@ -12,28 +12,28 @@
       "core": {
         "limit": 5000,
         "low_water_24h": 3624,
-        "remaining": 3755,
-        "reset_at": "2026-12-19T00:43:43Z",
-        "used": 1245
+        "remaining": 4428,
+        "reset_at": "2026-12-19T06:45:01Z",
+        "used": 572
       },
       "graphql": {
         "limit": 5000,
-        "low_water_24h": 4659,
-        "remaining": 4968,
-        "reset_at": "2026-12-19T01:26:51Z",
-        "used": 32
+        "low_water_24h": 4662,
+        "remaining": 4662,
+        "reset_at": "2026-12-19T06:40:18Z",
+        "used": 338
       },
-      "observed_at": "2026-12-19T00:36:21.204377+00:00",
+      "observed_at": "2026-12-19T06:18:01.710053+00:00",
       "search": {
         "limit": 30,
         "low_water_24h": 30,
         "remaining": 30,
-        "reset_at": "2026-12-19T00:37:21Z",
+        "reset_at": "2026-12-19T06:19:01Z",
         "used": 0
       }
     }
   ],
-  "published_at": "2026-12-19T00:37:42.569349Z",
+  "published_at": "2026-12-19T06:19:04.888525Z",
   "schema_version": 1,
   "top_consumers": null
 }
